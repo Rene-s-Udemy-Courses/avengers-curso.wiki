@@ -6,3 +6,7 @@ Hola Mundo
 Para mas información:
 
 [escríbame aquí](contact)
+
+for about info 
+
+[about](about)
