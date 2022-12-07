@@ -1,8 +1,8 @@
-[escríbame aquí](contact)# Welcome to the avengers-curso wiki!
+# Welcome to the avengers-curso wiki!
 
 Hola Mundo
 
 
 Para mas información:
 
-escríbame aquí
+[escríbame aquí](contact)
